@@ -1,0 +1,20 @@
+#-- IDE/editor files
+.vs/
+.vscode/
+.code/
+.idea/
+
+*.sln
+*.user
+*.suo
+
+# -- Build files
+x64/
+x86/
+bin/
+build/
+obj/
+out/
+
+# -- Dependencies to be added by user
+external/
